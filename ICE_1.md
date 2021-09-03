@@ -28,4 +28,4 @@ Words which are repeated the most are words that by removing them, the main cont
 
 ###
 output picture:
-![](https://files.fm/immortality_71#bcj4xykjj)
+![ ](https://files.fm/immortality_71#bcj4xykjj)
