@@ -28,4 +28,4 @@ Words which are repeated the most are words that by removing them, the main cont
 
 ###
 output picture:
-![](https://ibb.co/PTnGnNC)
+<img width="411" alt="Screen Shot 2021-09-02 at 11 55 05 PM" src="https://user-images.githubusercontent.com/78449799/131954979-30f94529-d1fd-4adb-85d6-35483048be30.png">
